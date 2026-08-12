@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Kiyan (k_F_) — Developer, Network Security Student &amp; Game Dev</title>
+    <meta name="description" content="Kiyan — also known as k_F_ or kiyanfnaflover-ui. A developer and network security student who builds for the web, crafts interactive game experiences, and tinkers with system infrastructure. Arch Linux daily driver.">
+    <meta name="keywords" content="Kiyan, k_F_, kiyanfnaflover-ui, developer, network security, game developer, Unity, Godot, Arch Linux, web developer, n8n, cybersecurity, FNaF, Minecraft mods">
+    <meta name="author" content="Kiyan (k_F_)">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="googlebot" content="index, follow">
+    <link rel="canonical" href="https://kiyanfnaflover-ui.github.io/">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://kiyanfnaflover-ui.github.io/">
+    <meta property="og:title" content="Kiyan (k_F_) — Developer, Security Student &amp; Game Dev">
+    <meta property="og:description" content="Developer and network security student who builds for the web, crafts game experiences, and tinkers with system infrastructure.">
+    <meta property="og:image" content="https://kiyanfnaflover-ui.github.io/fnaflover.jpeg">
+    <meta property="og:site_name" content="Kiyan (k_F_)">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://kiyanfnaflover-ui.github.io/">
+    <meta name="twitter:title" content="Kiyan (k_F_) — Developer, Security Student &amp; Game Dev">
+    <meta name="twitter:description" content="Developer and network security student who builds for the web, crafts game experiences, and tinkers with system infrastructure.">
+    <meta name="twitter:image" content="https://kiyanfnaflover-ui.github.io/fnaflover.jpeg">
+    <link rel="icon" type="image/jpeg" href="fnaflover.jpeg">
+    <link rel="apple-touch-icon" href="fnaflover.jpeg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"Person","name":"Kiyan","alternateName":["k_F_","kiyanfnaflover-ui","kf"],"url":"https://kiyanfnaflover-ui.github.io/","image":"https://kiyanfnaflover-ui.github.io/fnaflover.jpeg","jobTitle":"Developer & Network Security Student","knowsAbout":["Web Development","Network Security","Game Development","GNU/Linux","Automation","Unity","Godot","Arch Linux","n8n"],"sameAs":["https://github.com/kiyanfnaflover-ui"]}
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="particleCanvas" aria-hidden="true"></canvas>
+    <nav class="navbar" id="navbar">
+        <a href="/" class="nav-logo" aria-label="Home">
+            <img src="fnaflover.jpeg" alt="KF" class="nav-logo-img" width="36" height="36">
+        </a>
+        <div class="nav-links" id="navLinks">
+            <a href="#about">About</a>
+            <a href="#tech">Tech Stack</a>
+            <a href="#tools">Tools</a>
+            <a href="#links">Links</a>
+        </div>
+        <div class="nav-actions">
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+                <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            </button>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu"><span class="hamburger"></span></button>
+        </div>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#tech" class="mobile-link">Tech Stack</a>
+        <a href="#tools" class="mobile-link">Tools</a>
+        <a href="#links" class="mobile-link">Links</a>
+        <a href="https://github.com/kiyanfnaflover-ui" target="_blank" rel="noopener noreferrer" class="mobile-link">GitHub &nearr;</a>
+    </div>
+    <main>
+        <section class="hero" id="hero">
+            <div class="hero-inner container">
+                <div class="hero-text">
+                    <p class="hero-badge reveal"><span class="badge-dot"></span> Available for collaboration</p>
+                    <h1 class="hero-title reveal">Hey there! I am <span class="accent">Kiyan</span></h1>
+                    <h2 class="hero-subtitle reveal">Developer &amp; Network Security Student</h2>
+                    <p class="hero-desc reveal">A developer and network security student who lives in the terminal, builds for the web, crafts interactive game experiences, and tinkers with system infrastructure. Reactive by nature — always learning, always building, never staying static.</p>
+                    <div class="hero-actions reveal">
+                        <a href="#about" class="btn btn-primary"><span>Explore</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg></a>
+                        <a href="https://github.com/kiyanfnaflover-ui" target="_blank" rel="noopener noreferrer" class="btn btn-outline"><img src="github-icon.svg" alt="" width="16" height="16"><span>GitHub</span></a>
+                    </div>
+                    <div class="hero-handles reveal">
+                        <span class="handle-tag">k_F_</span><span class="handle-dot"></span><span class="handle-tag">kiyanfnaflover-ui</span><span class="handle-dot"></span><span class="handle-tag">kf</span>
+                    </div>
+                </div>
+                <div class="hero-visual reveal">
+                    <div class="hero-image-wrapper">
+                        <div class="hero-glow"></div>
+                        <img src="fnaflover.jpeg" alt="Kiyan (k_F_)" class="hero-img" width="320" height="320" loading="eager">
+                    </div>
+                    <div class="float-card fc-1"><img src="arch-linux-icon.svg" alt="" width="18" height="18"><span>Arch Linux</span></div>
+                    <div class="float-card fc-2"><img src="github-icon.svg" alt="" width="18" height="18"><span>Open Source</span></div>
+                    <div class="float-card fc-3"><img src="unity-icon.svg" alt="" width="18" height="18"><span>Game Dev</span></div>
+                </div>
+            </div>
+            <div class="scroll-hint reveal"><span>Scroll to explore</span><div class="scroll-arrow"></div></div>
+        </section>
+
+        <section class="section" id="about">
+            <div class="container">
+                <h2 class="section-title reveal">About Me</h2>
+                <div class="section-divider reveal"></div>
+                <div class="about-grid">
+                    <article class="about-card reveal">
+                        <div class="about-card-icon ic-shield"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+                        <h3>Systems &amp; Security</h3>
+                        <p>Deep diving into computer networking, firewall configurations, and network security fundamentals. I study how data moves, how to protect it, and how to think like both a defender and an attacker to build more resilient systems.</p>
+                    </article>
+                    <article class="about-card reveal">
+                        <div class="about-card-icon ic-linux"><img src="linux-icon.svg" alt="" width="24" height="24"></div>
+                        <h3>GNU/Linux Environment</h3>
+                        <p>Daily driving Arch Linux with XFCE and the Kitty terminal. Full control over my OS and workflow — from custom kernel parameters to dotfile configurations. If I can tweak it, I will.</p>
+                    </article>
+                    <article class="about-card reveal">
+                        <div class="about-card-icon ic-game"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="6" y1="3" x2="6" y2="15"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 0 1-9 9"/></svg></div>
+                        <h3>Game Dev &amp; Creative</h3>
+                        <p>Building mechanics in Unity and Godot, creating lightweight custom shaders, and developing tools and mods for games I love — including Five Nights at Freddy and Minecraft.</p>
+                    </article>
+                    <article class="about-card reveal">
+                        <div class="about-card-icon ic-ai"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a4 4 0 0 1 4 4c0 1.95-1.4 3.57-3.25 3.92"/><path d="M8.56 7.28A4 4 0 0 1 12 2"/><path d="M12 9.92C10.15 9.57 8.75 7.95 8.75 6"/><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 21v-2a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v2"/></svg></div>
+                        <h3>Automation &amp; AI</h3>
+                        <p>Integrating modern AI tools into daily coding workflows and building node-based automation pipelines using n8n. If a process repeats, I automate it. If a problem is complex, I let AI help me think through it.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="section section-alt" id="tech">
+            <div class="container">
+                <h2 class="section-title reveal">Tech Stack</h2>
+                <p class="section-subtitle reveal">Tools are only as good as what you build with them. Here are the languages, frameworks, and environments I use to bring projects to life.</p>
+                <div class="section-divider reveal"></div>
+                <div class="tech-category reveal">
+                    <h3 class="tech-cat-title">ὋB Frontend</h3>
+                    <p class="tech-cat-desc">Crafting responsive and interactive user interfaces.</p>
+                    <div class="tech-grid">
+                        <span class="tech-tag">HTML5</span><span class="tech-tag">CSS3</span><span class="tech-tag">JavaScript</span><span class="tech-tag">React</span><span class="tech-tag">Next.js</span><span class="tech-tag">TypeScript</span><span class="tech-tag">Tailwind CSS</span><span class="tech-tag">Responsive Design</span>
+                    </div>
+                </div>
+                <div class="tech-category reveal">
+                    <h3 class="tech-cat-title">☕ Backend &amp; Scripting</h3>
+                    <p class="tech-cat-desc">Building logic, backend systems, and automated scripts.</p>
+                    <div class="tech-grid">
+                        <span class="tech-tag">Node.js</span><span class="tech-tag">Python</span><span class="tech-tag">Bash</span><span class="tech-tag">Shell Scripting</span><span class="tech-tag">REST APIs</span><span class="tech-tag">n8n</span><span class="tech-tag">Database Design</span><span class="tech-tag">Server Config</span>
+                    </div>
+                </div>
+                <div class="tech-category reveal">
+                    <h3 class="tech-cat-title">ἺE Game Development</h3>
+                    <p class="tech-cat-desc">Designing mechanics, digital worlds, and shader logic.</p>
+                    <div class="tech-grid">
+                        <span class="tech-tag">Unity</span><span class="tech-tag">Godot</span><span class="tech-tag">C#</span><span class="tech-tag">GDScript</span><span class="tech-tag">Custom Shaders</span><span class="tech-tag">Minecraft Mods</span><span class="tech-tag">Game Mechanics</span><span class="tech-tag">Mod Development</span>
+                    </div>
+                </div>
+                <div class="tech-category reveal">
+                    <h3 class="tech-cat-title">ἱ0 Networking &amp; Systems</h3>
+                    <p class="tech-cat-desc">Understanding how data moves and operating natively in the terminal.</p>
+                    <div class="tech-grid">
+                        <span class="tech-tag">TCP/IP</span><span class="tech-tag">Routing &amp; Subnetting</span><span class="tech-tag">HTTP/HTTPS</span><span class="tech-tag">Network Defense</span><span class="tech-tag">Arch Linux</span><span class="tech-tag">XFCE</span><span class="tech-tag">Kitty Terminal</span><span class="tech-tag">System Admin</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="tools">
+            <div class="container">
+                <h2 class="section-title reveal">Tools, Platforms &amp; Automation</h2>
+                <p class="section-subtitle reveal">My daily drivers for version control, coding, and workflow automation.</p>
+                <div class="section-divider reveal"></div>
+                <div class="tools-grid">
+                    <div class="tool-card reveal">
+                        <div class="tool-icon"><img src="github-icon.svg" alt="" width="28" height="28"></div>
+                        <h3>Git &amp; GitHub</h3>
+                        <p>Version control and collaborative development. Every project lives in a repo — tracked, branched, and shipped.</p>
+                    </div>
+                    <div class="tool-card reveal">
+                        <div class="tool-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+                        <h3>Code Editors</h3>
+                        <p>Vim, VS Code, and whatever gets the job done. I value speed, extensibility, and a terminal-first workflow.</p>
+                    </div>
+                    <div class="tool-card reveal">
+                        <div class="tool-icon"><img src="n8n-icon.svg" alt="" width="28" height="28"></div>
+                        <h3>n8n Automation</h3>
+                        <p>Designing custom integrations and node-based automated pipelines. From webhooks to AI chains — if it can be automated, I build the flow.</p>
+                    </div>
+                    <div class="tool-card reveal">
+                        <div class="tool-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+                        <h3>Terminal &amp; CLI</h3>
+                        <p>The terminal is my home. Bash scripting, system monitoring, file management, and remote server operations — all from the command line.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURED PROJECT -->
+        <section class="section section-alt" id="project">
+            <div class="container">
+                <h2 class="section-title reveal">Featured Project</h2>
+                <div class="section-divider reveal"></div>
+                <div class="project-card reveal">
+                    <div class="project-card-inner">
+                        <div class="project-info">
+                            <span class="project-badge">Minecraft Mod</span>
+                            <h3>AI Admin Mod &amp; Chat Box</h3>
+                            <p>An AI-powered admin mod for Minecraft that brings intelligent moderation and a custom chat box experience. Integrates AI to assist server administrators with automated moderation, player management, and enhanced communication tools.</p>
+                            <a href="https://www.curseforge.com/minecraft/mc-mods/ai-admin-mod-and-chat-box" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                                <img src="curseforge-icon.svg" alt="" width="16" height="16">
+                                <span>View on CurseForge</span>
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                            </a>
+                        </div>
+                        <div class="project-visual">
+                            <div class="project-icon-wrap">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M7 8h10M7 12h6M7 16h8"/><circle cx="18" cy="18" r="4"/></svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- LINKS / STATS -->
+        <section class="section" id="links">
+            <div class="container">
+                <h2 class="section-title reveal">Quick Stats &amp; Handles</h2>
+                <div class="section-divider reveal"></div>
+                <div class="stats-grid">
+                    <div class="stat-card reveal">
+                        <h3>Handles</h3>
+                        <div class="handle-list">
+                            <span class="handle-tag lg">k_F_</span>
+                            <span class="handle-tag lg">kiyanfnaflover-ui</span>
+                            <span class="handle-tag lg">kf</span>
+                        </div>
+                    </div>
+                    <div class="stat-card reveal">
+                        <h3>Philosophy</h3>
+                        <p class="stat-text">Always learning, always building, never staying static.</p>
+                    </div>
+                    <div class="stat-card reveal">
+                        <h3>Current Focus</h3>
+                        <p class="stat-text">Computer Networking &amp; Network Security</p>
+                    </div>
+                </div>
+                <div class="link-buttons reveal">
+                    <a href="https://github.com/kiyanfnaflover-ui" target="_blank" rel="noopener noreferrer" class="link-btn">
+                        <img src="github-icon.svg" alt="" width="20" height="20">
+                        <div><strong>GitHub</strong><span>kiyanfnaflover-ui</span></div>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                    </a>
+                    <a href="https://www.curseforge.com/minecraft/mc-mods/ai-admin-mod-and-chat-box" target="_blank" rel="noopener noreferrer" class="link-btn">
+                        <img src="curseforge-icon.svg" alt="" width="20" height="20">
+                        <div><strong>CurseForge</strong><span>AI Admin Mod &amp; Chat Box</span></div>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>&copy; 2025 Kiyan (k_F_). Built with pure HTML, CSS &amp; JS. Deployed on GitHub Pages.</p>
+        </div>
+    </footer>
+
+    <script src="bot.js"></script>
+</body>
+</html>
